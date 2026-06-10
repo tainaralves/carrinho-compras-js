@@ -2,7 +2,7 @@
 
 Projeto desenvolvido durante os estudos de JavaScript na Alura.
 
-
+🔗 **Deploy:** https://carrinho-compras-js-six.vercel.app/
 
 ## 📖 Sobre o projeto
 
